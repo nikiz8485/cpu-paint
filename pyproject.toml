@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cpu-paint"
+version = "0.1.0"
+description = "Generate images locally on a CPU, without a GPU, an account or Python packages"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+classifiers = ["Operating System :: POSIX :: Linux", "Topic :: Multimedia :: Graphics"]
+
+[project.scripts]
+cpu-paint = "cpu_paint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

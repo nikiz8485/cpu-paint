@@ -1,0 +1,14 @@
+{
+  "name": "cpu-paint",
+  "description": "Lets Claude generate images locally on the CPU, without a GPU or an API key.",
+  "owner": {
+    "name": "nikiz8485"
+  },
+  "plugins": [
+    {
+      "name": "cpu-paint",
+      "source": "./",
+      "description": "Lets Claude generate images locally on the CPU, without a GPU or an API key."
+    }
+  ]
+}
